@@ -17,11 +17,11 @@ heroImage: "/img/cb-04-unicamp.jpeg"
 
 <details>
     <summary>Cálculo I - MAT 146</summary>
-    Conteúdo disponível no <a href="https://ava.ufv.br/">Pvanet Moodle</a></li>
+    
    <ul>
       <li>2025/2</li>
       <li>2026/1</li>
-      <li>2026/2</li>
+      <li>2026/2: <a href="https://drive.google.com/file/d/18-qkhFsB85sO2RHmkHuvKuLKpIPh2_6b/view?usp=sharing">Notas de Aula</a>. Os Exercícios, Plano de Ensino e materiais complementares estão disponíveis no <a href="https://ava.ufv.br/">Pvanet Moodle</a>. </li>
     </ul>  
    <div style="clear:both;"></div>
   </details>
@@ -38,7 +38,7 @@ heroImage: "/img/cb-04-unicamp.jpeg"
     <summary>Introdução à Álgebra Linear - MAT 137
     </summary>
     <ul>
-      <li>2025/2: Conteúdo disponível no <a href="https://ava.ufv.br/">Pvanet Moodle</a></li></li>
+      <li>2025/2: Conteúdo disponível no <a href="https://ava.ufv.br/">Pvanet Moodle</a></li>
     </ul>  
    <div style="clear:both;"></div>
   </details> 
