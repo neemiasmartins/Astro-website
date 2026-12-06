@@ -110,6 +110,10 @@ heroImage: "/img/cb-04-unicamp.jpeg"
 <div class="slider">
  
   <div class="slides">
+  <div id="slide-8">
+       <img src="/img/2026-2_UFV_146.jpeg" alt="MAT 146" width="300">
+        <div class="slide-text"> Cálculo 1 (MAT 146) - 2026/2 - UFV</div>
+    </div> 
   <div id="slide-7">
        <img src="/img/2026-1_UFV_146.jpeg" alt="MAT 146" width="300">
         <div class="slide-text"> Cálculo 1 (MAT 146) - 2026/1 - UFV</div>
@@ -141,6 +145,7 @@ heroImage: "/img/cb-04-unicamp.jpeg"
 
   </div></div>
   <div class="slider">
+  <a href="#slide-8"></a>
   <a href="#slide-7"></a>
   <a href="#slide-6"></a>
   <a href="#slide-5"></a>
