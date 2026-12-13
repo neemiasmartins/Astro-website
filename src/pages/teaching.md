@@ -55,6 +55,7 @@ heroImage: "/img/cb-04-unicamp.jpeg"
   <details>
     <summary>Medida e Integração - MAT 644 (Mestrado)</summary>
     <ul>
+      <li>2027/1: Em breve.</li>
       <li>2026/0: <a href="https://drive.google.com/file/d/18ZolB0LIO89RIehsOCpeJcTZpEd-Hz7Y/view?usp=sharing">Plano de Ensino</a>, <a href="https://drive.google.com/file/d/1lV3u6EK1YEpoqeiSnCcS9eKNg5x2EmiM/view?usp=drive_link">Exercícios</a>,<a href="https://drive.google.com/file/d/17OSDq_HiW6LGEgvxjs0Ep04CrKUvVShG/view?usp=drive_link"> Prova 1</a>, <a href="https://drive.google.com/file/d/1qgn6tBbt70ISwKLTsOmy7r9VeP5cwdDW/view?usp=drive_link">Prova 2</a></li>
     </ul>     
    <div style="clear:both;"></div>
@@ -110,10 +111,18 @@ heroImage: "/img/cb-04-unicamp.jpeg"
 <div class="slider">
  
   <div class="slides">
+  <div id="slide-10">
+       <img src="/img/2026-2_UFV_451-2.jpeg" alt="MAT 146" width="300">
+        <div class="slide-text"> Geometria Diferencial (MAT 451) - 2026/2 - UFV</div>
+  </div>
+  <div id="slide-9">
+       <img src="/img/2026-2_UFV_451.jpeg" alt="MAT 146" width="300">
+        <div class="slide-text"> Geometria Diferencial (MAT 451) - 2026/2 - UFV</div>
+  </div>
   <div id="slide-8">
        <img src="/img/2026-2_UFV_146.jpeg" alt="MAT 146" width="300">
         <div class="slide-text"> Cálculo 1 (MAT 146) - 2026/2 - UFV</div>
-    </div> 
+  </div> 
   <div id="slide-7">
        <img src="/img/2026-1_UFV_146.jpeg" alt="MAT 146" width="300">
         <div class="slide-text"> Cálculo 1 (MAT 146) - 2026/1 - UFV</div>
@@ -145,6 +154,8 @@ heroImage: "/img/cb-04-unicamp.jpeg"
 
   </div></div>
   <div class="slider">
+  <a href="#slide-10"></a>
+  <a href="#slide-9"></a>
   <a href="#slide-8"></a>
   <a href="#slide-7"></a>
   <a href="#slide-6"></a>
